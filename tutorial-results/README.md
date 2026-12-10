@@ -19,4 +19,6 @@ This is the saved output of my introductory EV2Gym notebook. It is a simulator c
 
 V2G was enabled in the example config, but the tutorial controller did not discharge. The reward is EV2Gym’s scenario-dependent score, not a monetary cost.
 
+![Saved EV2Gym tutorial plot: charging power, electricity price, and connected ports](tutorial-plot.png)
+
 [EV2Gym upstream repository and setup instructions](https://github.com/StavrosOrf/EV2Gym)
